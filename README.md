@@ -36,6 +36,6 @@ I submitted a patch for Databricks responses that split JSON across several text
 - **EnglishWork.** A vocabulary notebook built with React and TypeScript. Entries can be searched by English word, Chinese meaning, tag, or alternative expression. [Source](https://github.com/lkrr1213/EnglishWork)
 - **Bilingual portfolio.** I built my personal site with Astro and GitHub Pages. It documents my role in six research and engineering projects in English and Chinese. [English portfolio](https://lkrr1213.github.io/en/) · [Source](https://github.com/lkrr1213/lkrr1213.github.io)
 
-## 👷 My emails is: lkrr1213@163.com
+#### 👷 My emails is: kirak2026@163.com
 
 Thanks for stopping by, and feel free to reach out if you'd like to collaborate!
